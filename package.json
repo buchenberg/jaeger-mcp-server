@@ -1,5 +1,5 @@
 {
-  "name": "jaeger-mcp-server",
+  "name": "@buchenberg/jaeger-mcp-server",
   "version": "0.1.0",
   "description": "MCP Server for Jaeger",
   "type": "commonjs",
@@ -7,9 +7,18 @@
   "bin": {
     "jaeger-mcp-server": "./dist/index.js"
   },
-  "author": "Serkan Ozal <serkanozal86@gmail.com> (https://github.com/serkan-ozal)",
-  "homepage": "https://github.com/serkan-ozal/jaeger-mcp-server",
-  "repository": "serkan-ozal/jaeger-mcp-server",
+  "author": "buchenberg",
+  "homepage": "https://github.com/buchenberg/jaeger-mcp-server",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/buchenberg/jaeger-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/buchenberg/jaeger-mcp-server/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "license": "MIT",
   "keywords": [
     "mcp-server",
